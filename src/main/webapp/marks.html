@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Entry</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(to right, #00b4db, #0083b0);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .form-container {
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            width: 400px;
+        }
+        h2 {
+            text-align: center;
+            color: #006699;
+        }
+        input[type="text"], input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+        }
+        input[type="submit"] {
+            background-color: #00b4db;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        input[type="submit"]:hover {
+            background-color: #0083b0;
+        }
+        .link {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .link a {
+            color: #007acc;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Student Marks Entry</h2>
+        <form action="CalculatePercentage" method="post">
+            Roll Number: <input type="text" name="rollno" required><br>
+            Name: <input type="text" name="name" required><br>
+            Subject 1 Marks: <input type="number" name="sub1" required><br>
+            Subject 2 Marks: <input type="number" name="sub2" required><br>
+            Subject 3 Marks: <input type="number" name="sub3" required><br>
+            <input type="submit" value="Calculate & Save">
+        </form>
+        <div class="link">
+            <a href="ViewMarks">View All Students</a>
+        </div>
+    </div>
+</body>
+</html>
